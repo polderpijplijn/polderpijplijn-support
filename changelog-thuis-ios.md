@@ -3,6 +3,12 @@
 All notable changes per release. Newest first.
 Versions match the `vX.Y` tags and `CFBundleShortVersionString`.
 
+## 5.32 — 2026-12-01 (testversie)
+
+- **ERE-opbrengst van thuisladen (#76):** nieuwe kaart op Laden met het jaartotaal aan ERE's en een detailscherm per maand. De netafname telt in kWh (ook als de teller Wh of MWh geeft) en is per maand de grens; overschrijding krijg je te zien. Een laadsessie over de maandgrens wordt verdeeld volgens het werkelijke laadverloop, niet de tijd aan de stekker. Aan te zetten onder Instellingen > Laadpaal, met ERE-prijs en commissie (alleen Nederland, standaard uit).
+- **Instellingen (#80):** het welkomscherm bij de eerste start is nu hetzelfde formulier als Instellingen, met een Verbinden-knop; Status en Sensoren verschijnen pas na verbinden. Bedragen staan met het decimaalteken van je taal (1,40 in plaats van 1.40).
+- **Kleine punten (#77):** de adviesgrafiek op het thuisscherm heeft een kop en uitleg. Ventilatieadvies verschijnt alleen boven de ingestelde binnentemperatuur. De Huis-jaargrafiek toont geen punten meer van buiten de periode (ook niet in totaal en gemiddelde). Warmtepomp en efficiëntie laden de dagreeksen voor gas en buitentemperatuur uit de cache, zodat ze niet meer vastlopen.
+
 ## 5.31 — 2026-11-27 (testversie)
 
 - **iPad-navigatie:** de zijbalk is nu een aanpasbare tabbladenbalk. Klap je hem dicht of is het venster smal, dan staan de onderdelen als tabbalk bovenaan, met het tandwiel voor Instellingen erbij. De dubbele instellingenknop rechtsboven is weg.
