@@ -1,7 +1,7 @@
 # Polderpijplijn — Support
 
 Support en feedback voor de [Polderpijplijn](https://www.polderpijplijn.nl)-apps
-(Grim Reader, Thuis, …).
+(Grim Reader, PolderWatt, …).
 
 **Support and feedback for the Polderpijplijn apps.**
 

@@ -14,7 +14,7 @@ body:
       label: "Welke app? / Which app?"
       options:
         - Grim Reader
-        - Thuis
+        - PolderWatt
         - "Anders / Other"
     validations:
       required: true
