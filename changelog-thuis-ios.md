@@ -3,6 +3,11 @@
 All notable changes per release. Newest first.
 Versions match the `vX.Y` tags and `CFBundleShortVersionString`.
 
+## 5.34 — 2026-12-02 (testversie)
+
+- **Zon-jaaroverzicht mist maanden (#85):** springt een teller terug (zoals de Envoy-opbrengstteller bij een overloop in de firmware), dan telde die maand als 0 en ontbraken in het jaaroverzicht hele balken. Zo'n maand wordt nu opgeteld uit de dagverschillen; alleen de dag van de sprong valt weg.
+- **Buitensensor herkennen (#86):** de automatische herkenning koos soms een temperatuur van de auto of een apparaat (zoals een accutemperatuur met "buiten" in de naam) als buitensensor, waardoor warmtepomp en graaddagen verkeerd rekenden. Sensoren van een herkende auto en apparaattemperaturen vallen nu af; een eigen buitensensor, zoals een ESPHome-sensor, wordt wel herkend.
+
 ## 5.33 — 2026-12-02 (testversie)
 
 - **Onderweg in een andere tijdzone (#83):** staat het toestel in een andere tijdzone dan Home Assistant, dan schoven grafieken een maand op en kwamen er 0 graaddagen uit. Dag- en maandstatistiek volgen nu de kalender van Home Assistant, ook rond zomertijd en in de cache. Daardoor werken Stookefficiëntie, de ERE-maanden en de warmtepomp ook op reis.
