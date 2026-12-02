@@ -3,6 +3,12 @@
 All notable changes per release. Newest first.
 Versions match the `vX.Y` tags and `CFBundleShortVersionString`.
 
+## 5.33 — 2026-12-02 (testversie)
+
+- **Onderweg in een andere tijdzone (#83):** staat het toestel in een andere tijdzone dan Home Assistant, dan schoven grafieken een maand op en kwamen er 0 graaddagen uit. Dag- en maandstatistiek volgen nu de kalender van Home Assistant, ook rond zomertijd en in de cache. Daardoor werken Stookefficiëntie, de ERE-maanden en de warmtepomp ook op reis.
+- **Warmtepomp (#84):** gaf onderweg steeds "te weinig gas- en temperatuurdata" (door #83). Lukt het ophalen van de buitentemperatuur niet, dan zie je nu de echte foutmelding in plaats van die melding.
+- **Verbinding op afstand (#82):** viel weg na Klaar in Instellingen en bij terugkeer in de app. De app vergelijkt nu met de verbinding die werkelijk in gebruik is en verbindt alleen opnieuw als daar iets aan verandert.
+
 ## 5.32 — 2026-12-01 (testversie)
 
 - **ERE-opbrengst van thuisladen (#76):** nieuwe kaart op Laden met het jaartotaal aan ERE's en een detailscherm per maand. De netafname telt in kWh (ook als de teller Wh of MWh geeft) en is per maand de grens; overschrijding krijg je te zien. Een laadsessie over de maandgrens wordt verdeeld volgens het werkelijke laadverloop, niet de tijd aan de stekker. Aan te zetten onder Instellingen > Laadpaal, met ERE-prijs en commissie (alleen Nederland, standaard uit).
