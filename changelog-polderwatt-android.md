@@ -1,7 +1,12 @@
-# Changelog — Thuis (Android)
+# Changelog — PolderWatt (Android)
 
 All notable changes per release. Newest first.
 Versions match the `vX.Y` tags and `versionName`.
+
+## 4.98 — 2026-12-02
+- **Nieuwe naam: PolderWatt (Thuis#20).** De app heet nu PolderWatt, onder het icoon en in het info-scherm. Het tabblad "Thuis" heet nu Overzicht, net als op iOS.
+- **Locatie naar Open-Meteo afgerond (Thuis#87).** Ontbreekt een buitensensor met historie, dan vraagt de app historische buitentemperaturen op bij Open-Meteo. De locatie van je Home Assistant ging daarbij mee op ongeveer 11 meter nauwkeurig; die is nu afgerond op ongeveer een kilometer.
+- **Info-scherm.** De privacysectie noemt nu ook Open-Meteo en EnergyZero, waar de app zelf gegevens ophaalt, en linkt naar de volledige privacyverklaring. De tip over meetgeschiedenis noemt Home Assistant in plaats van HomeWizard.
 
 ## 4.97 — 2026-11-27
 - **Tariefkaart sneller (iOS #69).** De prijzencache haalt alleen de ontbrekende uren op, niet steeds het hele jaar. Lange prijshistorie en gasprijzen komen rechtstreeks van EnergyZero in plaats van via Home Assistant.
