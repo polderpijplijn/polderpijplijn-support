@@ -3,6 +3,10 @@
 All notable changes per release. Newest first.
 Versions match the `vX.Y` tags and `CFBundleShortVersionString`.
 
+## 5.36 — 2026-12-02 (testversie)
+
+- **Overzicht:** bovenaan staat nu de naam PolderWatt, met een i-knop die het info-scherm opent. "Je huis in beeld." (of "Je huis draait op zon.") staat er als ondertitel onder.
+
 ## 5.35 — 2026-12-02 (testversie)
 
 - **Nieuwe naam: PolderWatt (#20):** de app heet nu PolderWatt: onder het icoon, in het info-scherm, in de iPad-zijbalk en in de vraag om toegang tot het lokale netwerk.
