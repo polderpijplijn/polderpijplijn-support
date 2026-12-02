@@ -1,7 +1,13 @@
-# Changelog — Thuis
+# Changelog — PolderWatt
 
 All notable changes per release. Newest first.
 Versions match the `vX.Y` tags and `CFBundleShortVersionString`.
+
+## 5.35 — 2026-12-02 (testversie)
+
+- **Nieuwe naam: PolderWatt (#20):** de app heet nu PolderWatt: onder het icoon, in het info-scherm, in de iPad-zijbalk en in de vraag om toegang tot het lokale netwerk.
+- **Locatie naar Open-Meteo afgerond (#87):** ontbreekt een buitensensor met historie, dan vraagt de app historische buitentemperaturen op bij Open-Meteo. De locatie van je Home Assistant ging daarbij mee op ongeveer 11 meter nauwkeurig; die is nu afgerond op ongeveer een kilometer.
+- **Info-scherm:** de privacysectie noemt nu alle diensten waar de app zelf gegevens ophaalt (Open-Meteo, EnergyZero, Energy-Charts en de foto van je laadpaal) en linkt naar de volledige privacyverklaring. De tip over meetgeschiedenis noemt Home Assistant in plaats van HomeWizard.
 
 ## 5.34 — 2026-12-02 (testversie)
 
