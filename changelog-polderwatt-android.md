@@ -3,6 +3,9 @@
 All notable changes per release. Newest first.
 Versions match the `vX.Y` tags and `versionName`.
 
+## 4.99 — 2026-12-02
+- **Overzicht.** Bovenaan staat nu de naam PolderWatt, met een i-knop die het info-scherm opent. Daaronder staat "Je huis in beeld." of, als vrijwel al je stroom van de zon komt, "Je huis draait op zon.", net als op iOS.
+
 ## 4.98 — 2026-12-02
 - **Nieuwe naam: PolderWatt (Thuis#20).** De app heet nu PolderWatt, onder het icoon en in het info-scherm. Het tabblad "Thuis" heet nu Overzicht, net als op iOS.
 - **Locatie naar Open-Meteo afgerond (Thuis#87).** Ontbreekt een buitensensor met historie, dan vraagt de app historische buitentemperaturen op bij Open-Meteo. De locatie van je Home Assistant ging daarbij mee op ongeveer 11 meter nauwkeurig; die is nu afgerond op ongeveer een kilometer.
