@@ -3,6 +3,14 @@
 All notable changes per release. Newest first.
 Versions match the `vX.Y` tags and `versionName`.
 
+## 5.00 — 2026-12-03
+- **Nieuw ontwerp: warm minimalisme (iOS Thuis#70).** Android krijgt het ontwerp dat iOS sinds 5.27 heeft. Het oude, donkere ontwerp met gloeiende kaarten is weg. Er zijn warme achtergronden die licht en donker van het systeem volgen, één groen accent voor knoppen en navigatie, en vaste kleuren voor zon, net en gas.
+- **Vijf tabbladen.** Overzicht, Energie, Laden, Klimaat en Analyses, net als op iOS. Instellingen zit achter het tandwiel rechtsboven.
+- **Overzicht.** Een hoofdkaart met het huisverbruik nu en daaronder zon, net en (tijdens het laden) de auto. Daarna vier dagtotalen (opgewekt, netto net, verbruikt, gas) en het beste moment voor stroomverbruik met 24 balkjes per uur. Onder "In huis" staan de laadpaal, de ventilatietip en het weer.
+- **Energie.** Kies zon, net, huis of gas en zie de grafiek en details meteen op het tabblad. Onderaan staat een link naar de verkenning van een thuisbatterij.
+- **Laden en Klimaat** staan nu als eigen tabblad, met dezelfde bediening als voorheen.
+- **Analyses.** Vast vs. dynamisch als hoofdkaart, daaronder Verkenningen (thuisbatterij, warmtepomp, stookefficiëntie) en Historie (opbrengst door zon, verbruik per maand).
+
 ## 4.99 — 2026-12-02
 - **Overzicht.** Bovenaan staat nu de naam PolderWatt, met een i-knop die het info-scherm opent. Daaronder staat "Je huis in beeld." of, als vrijwel al je stroom van de zon komt, "Je huis draait op zon.", net als op iOS.
 
