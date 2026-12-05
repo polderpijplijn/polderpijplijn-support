@@ -3,6 +3,11 @@
 All notable changes per release. Newest first.
 Versions match the `vX.Y` tags and `CFBundleShortVersionString`.
 
+## 5.89 — 2026-12-05
+
+- **Meer leesacties voor Opdrachten en AI.** Drie nieuwe acties geven gegevens terug zonder de app te openen. **Wat lees ik nu?** geeft je lopende boeken, met voortgang, wanneer je ze het laatst las en hoe lang je nog ongeveer bezig bent. **Volgend ongelezen deel** zoekt het eerstvolgende deel uit een serie dat je nog niet begonnen bent, en noemt ontbrekende delen. **Leesoverzicht** geeft je leestijd, schrijvers en onderwerpen van dit toestel, met de boeken die je uitlas (#547).
+- **Meer links vanuit ChatGPT.** Naast verder lezen openen links nu ook je laatste luisterboek op je positie (`/grim-reader/listen`), de boekenlijst met filters op taal, onderwerp, leesstatus en een zoekterm (`/grim-reader/search?…`) en het Leesoverzicht (`/grim-reader/overview`). Een boek open je via de zoekterm. Een onbekende of lege waarde in de link wordt overgeslagen (#551).
+
 ## 5.88 — 2026-12-05
 
 - **Boekgegevens voor Opdrachten en AI.** Drie nieuwe acties in Opdrachten geven gegevens terug zonder de app te openen: **Vind boeken**, **Gelezen boeken** en **Lijkt op dit boek**. Per boek krijg je onder meer schrijver, serie, leesstatus, voortgang, waardering, onderwerpen, samenvatting en de datum waarop je het uitlas, ook als tekst voor een AI-stap zoals ChatGPT. Ze werken met en zonder Grimmory-server; met server staan je Grimmory-boeken en je eigen boeken in één lijst, zonder downloads dubbel. Wat de app niet weet, blijft onbekend. Herlezen verschuift de uitgelezen datum niet (#546).
