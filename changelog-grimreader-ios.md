@@ -3,6 +3,12 @@
 All notable changes per release. Newest first.
 Versions match the `vX.Y` tags and `CFBundleShortVersionString`.
 
+## 5.88 — 2026-12-05
+
+- **Boekgegevens voor Opdrachten en AI.** Drie nieuwe acties in Opdrachten geven gegevens terug zonder de app te openen: **Vind boeken**, **Gelezen boeken** en **Lijkt op dit boek**. Per boek krijg je onder meer schrijver, serie, leesstatus, voortgang, waardering, onderwerpen, samenvatting en de datum waarop je het uitlas, ook als tekst voor een AI-stap zoals ChatGPT. Ze werken met en zonder Grimmory-server; met server staan je Grimmory-boeken en je eigen boeken in één lijst, zonder downloads dubbel. Wat de app niet weet, blijft onbekend. Herlezen verschuift de uitgelezen datum niet (#546).
+- **Verder lezen vanuit ChatGPT.** Een link naar `www.polderpijplijn.nl/grim-reader/continue` opent Grim Reader en gaat verder met je huidige boek, net als Lees verder en Siri. Heb je geen lopend boek, dan opent de bibliotheek met een melding (#548).
+- **Geen crash meer bij het afspelen van een audioboek.** De omslag voor het vergrendelscherm en het Bedieningspaneel werd op de verkeerde draad opgevraagd, waardoor de app kon vastlopen zodra een audioboek begon te spelen (#545).
+
 ## 5.87 — 2026-11-17
 
 - **Bladeren met toetsenbord, klik en trackpad op de Mac en de iPad.** In de EPUB-lezer blader je met de pijltjestoetsen, met spatie en shift-spatie en met PageUp/PageDown. Op de Mac bladert een klik in de linker- of rechterrand, en een veeg met twee vingers over het trackpad slaat precies één pagina om (#542).
