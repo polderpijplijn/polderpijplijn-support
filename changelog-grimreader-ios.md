@@ -3,6 +3,10 @@
 All notable changes per release. Newest first.
 Versions match the `vX.Y` tags and `CFBundleShortVersionString`.
 
+## 5.90 — 2026-12-05
+
+- **Met Siri zoeken op onderwerp of schrijver.** Zeg "Zoek op onderwerp in Grim Reader" of "Zoek een schrijver in Grim Reader", en Siri vraagt welk onderwerp of welke schrijver. Hoofdletters en accenten maken niet uit, en een achternaam is genoeg als maar één schrijver zo heet. Kent je bibliotheek het onderwerp of de schrijver niet, dan zoekt de lijst op wat je zei (#552).
+
 ## 5.89 — 2026-12-05
 
 - **Meer leesacties voor Opdrachten en AI.** Drie nieuwe acties geven gegevens terug zonder de app te openen. **Wat lees ik nu?** geeft je lopende boeken, met voortgang, wanneer je ze het laatst las en hoe lang je nog ongeveer bezig bent. **Volgend ongelezen deel** zoekt het eerstvolgende deel uit een serie dat je nog niet begonnen bent, en noemt ontbrekende delen. **Leesoverzicht** geeft je leestijd, schrijvers en onderwerpen van dit toestel, met de boeken die je uitlas (#547).
