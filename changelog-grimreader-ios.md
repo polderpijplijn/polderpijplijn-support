@@ -3,6 +3,10 @@
 All notable changes per release. Newest first.
 Versions match the `vX.Y` tags and `CFBundleShortVersionString`.
 
+## 5.91 — 2026-12-06
+
+- **Lichtere opstart bij grote bibliotheken.** Bij het bijwerken van Spotlight werden alle boeksamenvattingen opnieuw opgeschoond in dezelfde draad die de bediening en het scherm verzorgt. Spotlight slaat dat overbodige werk nu over, voor zowel WebDAV als Grimmory-serverboeken. Opdrachten blijft alle boekgegevens ontvangen (#553).
+
 ## 5.90 — 2026-12-05
 
 - **Met Siri zoeken op onderwerp of schrijver.** Zeg "Zoek op onderwerp in Grim Reader" of "Zoek een schrijver in Grim Reader", en Siri vraagt welk onderwerp of welke schrijver. Hoofdletters en accenten maken niet uit, en een achternaam is genoeg als maar één schrijver zo heet. Kent je bibliotheek het onderwerp of de schrijver niet, dan zoekt de lijst op wat je zei (#552).
