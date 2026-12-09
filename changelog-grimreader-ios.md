@@ -3,6 +3,11 @@
 All notable changes per release. Newest first.
 Versions match the `vX.Y` tags and `CFBundleShortVersionString`.
 
+## 5.93 — 2026-12-09
+
+- **Siri leest de pagina mee.** Vraag je in de EPUB-lezer iets over wat je leest, zoals "vat deze pagina samen", dan krijgt ChatGPT nu de tekst van de pagina, met titel, schrijver en paginanummer. Eerder ging er een schermafbeelding heen. Werkt ook voor boeken die je via WebDAV, Ontdekken of import opent. Vanaf iOS 18.2 (#556).
+- **Zoeklinks met Engelse namen.** Links naar de boekenlijst kennen nu `language`, `subject` en `status` (`unread`, `reading`, `read`, `finished`, `abandoned`). De Nederlandse namen blijven werken; staan beide in een link, dan telt de Engelse (#555).
+
 ## 5.92 — 2026-12-09
 
 - **Vraag ChatGPT over het boek dat je leest.** Met Apple Intelligence weet Siri nu welk boek je open hebt, in de lezer en op de boekpagina. Vraag je "vraag ChatGPT welk deel van de serie dit is" of "hoe ver ben ik?", dan krijgt ChatGPT de gegevens van het boek mee: serie, leesstatus, voortgang, resterende leestijd, waardering en onderwerpen. Werkt vanaf iOS 18.2. Ook in Opdrachten gaan een boek en een boekenlijst nu als volledige tekst naar een deelactie of een ChatGPT-stap, niet alleen als titel (#554).
