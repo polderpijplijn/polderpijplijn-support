@@ -3,9 +3,9 @@
 All notable changes per release. Newest first.
 Versions match the `vX.Y` tags and `CFBundleShortVersionString`.
 
-## 5.94 — 2026-12-09
+## 5.95 — 2026-12-09
 
-- **Siri en het boek op het scherm, tweede poging.** In 5.93 kreeg ChatGPT nog steeds een schermafbeelding in plaats van de tekst. Grim Reader meldt het boek en de pagina nu ook aan voor Handoff, wat Siri vermoedelijk nodig heeft. Het type voor de pagina ontbrak in de aanmelding bij iOS; dat is hersteld. Tijdelijk is er een actie **Siri-diagnose** in Opdrachten die laat zien waar het misgaat (#556).
+- **Siri en het boek op het scherm, tweede poging.** In 5.93 kreeg ChatGPT nog steeds een schermafbeelding in plaats van de tekst. Grim Reader meldt het boek en de pagina nu ook aan voor Handoff, wat Siri vermoedelijk nodig heeft. Het type voor de pagina ontbrak in de aanmelding bij iOS; dat is hersteld. Tijdelijk is er een actie **Diagnose schermvragen** in Opdrachten die laat zien waar het misgaat (#556). 5.94 is nooit verschenen: App Store Connect weigerde de build omdat de omschrijving van die actie "Siri" bevatte.
 
 ## 5.93 — 2026-12-09
 
