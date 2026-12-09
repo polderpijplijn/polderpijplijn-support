@@ -3,6 +3,10 @@
 All notable changes per release. Newest first.
 Versions match the `vX.Y` tags and `CFBundleShortVersionString`.
 
+## 5.92 — 2026-12-09
+
+- **Vraag ChatGPT over het boek dat je leest.** Met Apple Intelligence weet Siri nu welk boek je open hebt, in de lezer en op de boekpagina. Vraag je "vraag ChatGPT welk deel van de serie dit is" of "hoe ver ben ik?", dan krijgt ChatGPT de gegevens van het boek mee: serie, leesstatus, voortgang, resterende leestijd, waardering en onderwerpen. Werkt vanaf iOS 18.2. Ook in Opdrachten gaan een boek en een boekenlijst nu als volledige tekst naar een deelactie of een ChatGPT-stap, niet alleen als titel (#554).
+
 ## 5.91 — 2026-12-06
 
 - **Lichtere opstart bij grote bibliotheken.** Bij het bijwerken van Spotlight werden alle boeksamenvattingen opnieuw opgeschoond in dezelfde draad die de bediening en het scherm verzorgt. Spotlight slaat dat overbodige werk nu over, voor zowel WebDAV als Grimmory-serverboeken. Opdrachten blijft alle boekgegevens ontvangen (#553).
