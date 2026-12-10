@@ -3,6 +3,10 @@
 All notable changes per release. Newest first.
 Versions match the `vX.Y` tags and `versionName`.
 
+## 5.01 — 2026-12-10
+- **Ventilatie-advies (Thuis#91).** In een gewoon gestookt huis kwam steeds de tip om te koelen én te drogen. Koelen verschijnt nu pas vanaf 22° binnen (2° boven de vaste grens van 20°) als het buiten koeler is. Drogen verschijnt alleen als het binnen vochtig is (60% of meer) en de buitenlucht droger. iOS rekent vanaf de ingestelde binnentemperatuur; Android heeft die instelling niet.
+- **Energie (#12).** De regel "Thuisbatterij verkennen" onderaan het tabblad is weg. De verkenning staat al onder Analyses → Verkenningen.
+
 ## 5.00 — 2026-12-03
 - **Nieuw ontwerp: warm minimalisme (iOS Thuis#70).** Android krijgt het ontwerp dat iOS sinds 5.27 heeft. Het oude, donkere ontwerp met gloeiende kaarten is weg. Er zijn warme achtergronden die licht en donker van het systeem volgen, één groen accent voor knoppen en navigatie, en vaste kleuren voor zon, net en gas.
 - **Vijf tabbladen.** Overzicht, Energie, Laden, Klimaat en Analyses, net als op iOS. Instellingen zit achter het tandwiel rechtsboven.
