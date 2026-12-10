@@ -3,18 +3,21 @@
 All notable changes per release. Newest first.
 Versions match the `vX.Y` tags and `CFBundleShortVersionString`.
 
+> **Siri-schermvragen zijn experimenteel.** Op de geteste iPad bood Siri alleen een schermafbeelding aan. Het doorgeven van boekgegevens of EPUB-tekst aan ChatGPT is niet bevestigd.
+
 ## 5.95 — 2026-12-09
 
-- **Siri en het boek op het scherm, tweede poging.** In 5.93 kreeg ChatGPT nog steeds een schermafbeelding in plaats van de tekst. Grim Reader meldt het boek en de pagina nu ook aan voor Handoff, wat Siri vermoedelijk nodig heeft. Het type voor de pagina ontbrak in de aanmelding bij iOS; dat is hersteld. Tijdelijk is er een actie **Diagnose schermvragen** in Opdrachten die laat zien waar het misgaat (#556). 5.94 is nooit verschenen: App Store Connect weigerde de build omdat de omschrijving van die actie "Siri" bevatte.
+- **Siri-schermvragen getest.** In testbuild 5.95 is onderzocht of Siri de inhoud van het scherm kon doorgeven. Op de geteste iPad bood Siri alleen een schermafbeelding aan, ook in Safari en Notities. Handoff inschakelen hielp daar niet. De tijdelijke diagnoseactie is na de test uit de broncode verwijderd (#556). Testbuild 5.94 is niet verspreid.
 
 ## 5.93 — 2026-12-09
 
-- **Siri leest de pagina mee.** Vraag je in de EPUB-lezer iets over wat je leest, zoals "vat deze pagina samen", dan krijgt ChatGPT nu de tekst van de pagina, met titel, schrijver en paginanummer. Eerder ging er een schermafbeelding heen. Werkt ook voor boeken die je via WebDAV, Ontdekken of import opent. Vanaf iOS 18.2 (#556).
+- **Paginagegevens voor Siri (experimenteel).** De EPUB-lezer biedt de tekst van de getoonde pagina aan voor schermvragen. Of Siri die tekst met titel, schrijver en paginanummer aan ChatGPT doorgeeft, is niet bevestigd (#556).
 - **Zoeklinks met Engelse namen.** Links naar de boekenlijst kennen nu `language`, `subject` en `status` (`unread`, `reading`, `read`, `finished`, `abandoned`). De Nederlandse namen blijven werken; staan beide in een link, dan telt de Engelse (#555).
 
 ## 5.92 — 2026-12-09
 
-- **Vraag ChatGPT over het boek dat je leest.** Met Apple Intelligence weet Siri nu welk boek je open hebt, in de lezer en op de boekpagina. Vraag je "vraag ChatGPT welk deel van de serie dit is" of "hoe ver ben ik?", dan krijgt ChatGPT de gegevens van het boek mee: serie, leesstatus, voortgang, resterende leestijd, waardering en onderwerpen. Werkt vanaf iOS 18.2. Ook in Opdrachten gaan een boek en een boekenlijst nu als volledige tekst naar een deelactie of een ChatGPT-stap, niet alleen als titel (#554).
+- **Boekgegevens voor Siri (experimenteel).** De lezer en de boekpagina bieden boekgegevens aan voor schermvragen, zoals serie, leesstatus en voortgang. Of Siri die gegevens aan ChatGPT doorgeeft, is niet bevestigd (#556).
+- **Boeken delen vanuit Opdrachten.** In Opdrachten kun je een boek of lijst met boeken als tekst doorgeven aan een deelactie of een ChatGPT-stap, niet alleen als titel (#554).
 
 ## 5.91 — 2026-12-06
 
