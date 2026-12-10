@@ -3,6 +3,13 @@
 All notable changes per release. Newest first.
 Versions match the `vX.Y` tags and `CFBundleShortVersionString`.
 
+## 5.37 — 2026-12-10 (testversie)
+
+- **Laden op iPad (#88):** de titel bovenaan is weer zichtbaar. De actieradiuskaart is een stilstaand kaartbeeld; een verouderd beeld na annuleren wordt niet meer getoond.
+- **Laden: start/stop-knop (#89):** de knop is gevuld en kleurt rood zolang er geladen wordt.
+- **Ventilatie-advies (#91):** in een gewoon gestookt huis kwam steeds de tip om te koelen én te drogen. Koelen verschijnt nu pas als het binnen minstens 2° warmer is dan ingesteld en buiten koeler. Drogen verschijnt alleen als het binnen warmer is dan ingesteld, vochtig (60% of meer) en de buitenlucht droger.
+- **Energie (#92):** de regel "Thuisbatterij verkennen" onderaan het tabblad is weg. De verkenning staat al onder Analyses → Verkenningen.
+
 ## 5.36 — 2026-12-02 (testversie)
 
 - **Overzicht:** bovenaan staat nu de naam PolderWatt, met een i-knop die het info-scherm opent. "Je huis in beeld." (of "Je huis draait op zon.") staat er als ondertitel onder.
