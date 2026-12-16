@@ -5,6 +5,11 @@ Versions match the `vX.Y` tags and `CFBundleShortVersionString`.
 
 > **Siri-schermvragen zijn experimenteel.** Op de geteste iPad bood Siri alleen een schermafbeelding aan. Het doorgeven van boekgegevens of EPUB-tekst aan ChatGPT is niet bevestigd.
 
+## 5.96 — 2026-12-16
+
+- **Sneller terug naar je open boek.** Bij opnieuw starten krijgt het laatst geopende boek voorrang. De app zoekt het gericht terug, gebruikt beschikbare lokale gegevens en stelt bibliotheekwerk, Spotlight, AI en onderhoud uit tot de lezer in beeld staat. Een EPUB hervat zonder op de omslag te wachten; de opgeslagen leespositie blijft behouden (#558).
+- **Tijdelijke Siri-diagnose opgeruimd.** Het testlogboek is verwijderd en de tijdelijke Handoff-instelling is teruggedraaid. Siri-schermvragen blijven experimenteel (#556).
+
 ## 5.95 — 2026-12-09
 
 - **Siri-schermvragen getest.** In testbuild 5.95 is onderzocht of Siri de inhoud van het scherm kon doorgeven. Op de geteste iPad bood Siri alleen een schermafbeelding aan, ook in Safari en Notities. Handoff inschakelen hielp daar niet. De tijdelijke diagnoseactie is na de test uit de broncode verwijderd (#556). Testbuild 5.94 is niet verspreid.
