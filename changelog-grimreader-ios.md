@@ -5,6 +5,11 @@ Versions match the `vX.Y` tags and `CFBundleShortVersionString`.
 
 > **Siri-schermvragen zijn experimenteel.** Op de geteste iPad bood Siri alleen een schermafbeelding aan. Het doorgeven van boekgegevens of EPUB-tekst aan ChatGPT is niet bevestigd.
 
+## 5.97 — 2026-12-16
+
+- **Sneller boekdetail, zoeken en omslagen.** Bij een gedownload boek met volledige gegevens toont het boekdetail die meteen, zonder het bestand opnieuw uit te lezen; oudere downloads lezen het bestand buiten de hoofdthread. Zoekresultaten en de link naar alle treffers verschijnen zonder te wachten op de aanvullende series. Verkleinde omslagen worden hergebruikt bij terugscrollen (#559).
+- **Vangnet bij hervatten.** Meldt de lezer zich na het hervatten van een boek niet gereed, dan start de bibliotheek na 30 seconden alsnog (#558, #559).
+
 ## 5.96 — 2026-12-16
 
 - **Sneller terug naar je open boek.** Bij opnieuw starten krijgt het laatst geopende boek voorrang. De app zoekt het gericht terug, gebruikt beschikbare lokale gegevens en stelt bibliotheekwerk, Spotlight, AI en onderhoud uit tot de lezer in beeld staat. Een EPUB hervat zonder op de omslag te wachten; de opgeslagen leespositie blijft behouden (#558).
