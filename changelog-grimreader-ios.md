@@ -5,6 +5,10 @@ Versions match the `vX.Y` tags and `CFBundleShortVersionString`.
 
 > **Siri-schermvragen zijn experimenteel.** Op de geteste iPad bood Siri alleen een schermafbeelding aan. Het doorgeven van boekgegevens of EPUB-tekst aan ChatGPT is niet bevestigd.
 
+## 5.98 — 2026-12-21
+
+- **Strips van Grimmory offline lezen.** Bij een CBZ- of CBR-strip van een Grimmory-server staat nu naast **Lezen** een knop **Downloaden**. Een gedownloade strip opent ook zonder verbinding, en de leespositie blijft gelijk met streamen en de webclient: de app volgt de paginavolgorde van de server. Een CBR wordt bij het downloaden omgezet; een eerder gedownloade CBR bij de eerste keer openen. Openen en meteen sluiten zonder te bladeren verandert je positie op Grimmory niet. CB7-strips blijven alleen streamend te lezen (#560).
+
 ## 5.97 — 2026-12-16
 
 - **Sneller boekdetail, zoeken en omslagen.** Bij een gedownload boek met volledige gegevens toont het boekdetail die meteen, zonder het bestand opnieuw uit te lezen; oudere downloads lezen het bestand buiten de hoofdthread. Zoekresultaten en de link naar alle treffers verschijnen zonder te wachten op de aanvullende series. Verkleinde omslagen worden hergebruikt bij terugscrollen (#559).
