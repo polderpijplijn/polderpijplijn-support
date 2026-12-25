@@ -5,6 +5,16 @@ Versions match the `vX.Y` tags and `CFBundleShortVersionString`.
 
 > **Siri-schermvragen zijn experimenteel.** Op de geteste iPad bood Siri alleen een schermafbeelding aan. Het doorgeven van boekgegevens of EPUB-tekst aan ChatGPT is niet bevestigd.
 
+## 5.99 — 2026-12-25
+
+- **Wisselen van server of account.** Na uitloggen of overstappen blijven er geen gegevens, omslagen of foto's van de vorige verbinding meer hangen. Een mislukte of geannuleerde inlogpoging verandert niets aan je huidige verbinding (#563).
+- **Strips met bijzondere tekens in bestandsnamen.** Pagina's waarvan de bestandsnaam geen UTF-8 is, werden zonder melding overgeslagen. Ze staan nu gewoon in de strip (#564).
+- **Verwijderen in een gemengde serie.** Verwijderen op de Grimmory-server geldt alleen nog voor boeken van die server. De knop en de bevestiging noemen de bron en het juiste aantal, ook bij Favorieten (#565).
+- **Taalbalk klopt per scherm.** Luisterboeken, strips en onderwerpen tonen elk hun eigen talen, en de balk verdwijnt niet meer na een serverfout (#566).
+- **Beter leesbaar in Modern.** Goudkleurige tekst en knoppen hebben meer contrast. Bij grote tekst en op de iPad zijn uitlijning, titels en portretten verbeterd (#567, #568).
+- **Vertalingen.** Teksten die in elke taal Nederlands bleven, zoals tijdsduren en meldingen over dubbele boeken, volgen nu de taal van de app (#569).
+- **WebDAV-scan met een afgeschermde map.** Eén map waar je account niet in mag, stopt de scan niet meer. De map wordt overgeslagen en gemeld, en zolang dat zo is ruimt de scan geen boeken op (#570).
+
 ## 5.98 — 2026-12-21
 
 - **Strips van Grimmory offline lezen.** Bij een CBZ- of CBR-strip van een Grimmory-server staat nu naast **Lezen** een knop **Downloaden**. Een gedownloade strip opent ook zonder verbinding, en de leespositie blijft gelijk met streamen en de webclient: de app volgt de paginavolgorde van de server. Een CBR wordt bij het downloaden omgezet; een eerder gedownloade CBR bij de eerste keer openen. Openen en meteen sluiten zonder te bladeren verandert je positie op Grimmory niet. CB7-strips blijven alleen streamend te lezen (#560).
