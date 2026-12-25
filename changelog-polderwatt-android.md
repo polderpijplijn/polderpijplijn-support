@@ -3,6 +3,13 @@
 All notable changes per release. Newest first.
 Versions match the `vX.Y` tags and `versionName`.
 
+## 5.02 — 2026-12-25
+- **Laadkosten per uur (#19, Thuis#99).** Laadkosten rekenden altijd met het daltarief, ook overdag en bij een dynamisch contract. Elk uur telt nu tegen zijn eigen prijs: normaal of dal bij een vast contract, de uurprijs met belasting, opslag en btw bij een dynamisch contract. Sessiedetail, "Vandaag geladen" en de laadgeschiedenis gebruiken dezelfde berekening. Ontbreekt een uurprijs of je normaaltarief, dan zie je geen bedrag. Het lopende uur telt je zonnestroom nu direct mee.
+- **Beste moment (#18, Thuis#100).** Een klein beetje verwachte zon verdringt het goedkoopste uur niet meer. Hoe meer zon er verwacht wordt, hoe zwaarder die meetelt.
+- **Huisverbruik nu (#13).** Bleef 's nachts op een oude waarde staan zolang de zonsensor op 0 stond. Het volgt nu de netmeter.
+- **Van demo of een andere Home Assistant naar je eigen (#15).** Gegevens van de vorige verbinding blijven niet meer staan, en ontbrekende sensoren worden meteen automatisch gekoppeld.
+- **Verbinding (#16, #17).** Een oude herstelpoging breekt een nieuwe verbinding niet meer af. De melding "Ongeldig token" blijft staan en is vertaald.
+
 ## 5.01 — 2026-12-10
 - **Ventilatie-advies (Thuis#91).** In een gewoon gestookt huis kwam steeds de tip om te koelen én te drogen. Koelen verschijnt nu pas vanaf 22° binnen (2° boven de vaste grens van 20°) als het buiten koeler is. Drogen verschijnt alleen als het binnen vochtig is (60% of meer) en de buitenlucht droger. iOS rekent vanaf de ingestelde binnentemperatuur; Android heeft die instelling niet.
 - **Energie (#12).** De regel "Thuisbatterij verkennen" onderaan het tabblad is weg. De verkenning staat al onder Analyses → Verkenningen.
