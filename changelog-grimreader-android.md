@@ -3,6 +3,18 @@
 Alle noemenswaardige wijzigingen per release. Nieuwste eerst.
 Versies komen overeen met de `vX.Y`-tags en `versionName`.
 
+## 1.33 — 2026-12-25
+
+- **Klaar voor nieuwere Grimmory-servers.** De app gebruikt nu de ondersteunde
+  API van Grimmory. Bibliotheken werken daardoor ook voor accounts zonder
+  beheerrechten, en leesvoortgang wordt per bestand bewaard. Oudere servers
+  blijven werken (#74).
+- **Veiliger sjablonen importeren.** Een sjabloon met een ongeldige id kon bij het
+  importeren andere bestanden van de app wissen. Zo'n pakket wordt nu geweigerd
+  met een duidelijke melding, voordat er iets verandert. Een id mag letters (a–z),
+  cijfers, koppeltekens en lage streepjes bevatten. Al geïnstalleerde sjablonen
+  blijven werken (#77).
+
 ## 1.29 — 2026-10-19
 
 - **Nieuw leesmenu.** EPUB, PDF en strips hebben een zwevend leesmenu met positie
