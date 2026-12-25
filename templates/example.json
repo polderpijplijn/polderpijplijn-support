@@ -4,23 +4,21 @@
   "description": "A short description of your template",
   "author": "Your Name",
 
-  "color_primary":    "#C41E3A",
+  "color_primary":    "#D9304C",
   "color_secondary":  "#0B6623",
   "color_background": "#FFF8DC",
   "color_text":       "#2C2C2C",
-  "color_accent":     "#FFD700",
-  "color_muted":      "#8B7355",
+  "color_accent":     "#D9304C",
+  "color_muted":      "#6B5842",
 
-  "font_heading": "Georgia",
-  "font_body":    "Avenir",
-  "font_mono":    "Menlo-Regular",
+  "font_heading": "system",
+  "font_body":    "georgia",
+  "font_mono":    "system",
 
-  "image_background":   "background.jpg",
-  "image_header":       null,
-  "image_footer":       null,
+  "image_background":   null,
   "image_book_card_bg": null,
 
   "corner_radius": 16,
   "shadow_radius": 6,
-  "card_opacity": 0.75
+  "card_opacity": 1.0
 }
