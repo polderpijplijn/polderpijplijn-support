@@ -5,6 +5,10 @@ Versions match the `vX.Y` tags and `CFBundleShortVersionString`.
 
 > **Siri-schermvragen zijn experimenteel.** Op de geteste iPad bood Siri alleen een schermafbeelding aan. Het doorgeven van boekgegevens of EPUB-tekst aan ChatGPT is niet bevestigd.
 
+## 6.00 — 2026-12-25
+
+- **Veiliger sjablonen importeren.** Een sjabloon met een ongeldige id kon bij het importeren andere mappen van de app wissen. Zo'n pakket wordt nu geweigerd met een duidelijke melding, voordat er iets verandert. Een id mag letters (a–z), cijfers, koppeltekens en lage streepjes bevatten. Al geïnstalleerde sjablonen blijven werken (#571).
+
 ## 5.99 — 2026-12-25
 
 - **Wisselen van server of account.** Na uitloggen of overstappen blijven er geen gegevens, omslagen of foto's van de vorige verbinding meer hangen. Een mislukte of geannuleerde inlogpoging verandert niets aan je huidige verbinding (#563).
