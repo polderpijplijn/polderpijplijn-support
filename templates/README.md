@@ -21,7 +21,7 @@ Go to **Settings → Appearance and templates**. On iPhone and iPad, choose **Im
 
 On iPhone and iPad you can also open a `.grimtemplate` file from Files, Mail or AirDrop with Grim Reader. If nothing happens, import it from Settings: the app then tells you what is wrong.
 
-To switch or delete templates, open **Reading template** (iPhone and iPad) or **Manage templates** (Android). On iPhone and iPad, swipe left on a template to delete it. The built-in templates cannot be deleted.
+To switch or delete templates, open **Reading template** (iPhone and iPad) or **Manage templates** (Android). On iPhone and iPad, swipe left on a template and tap **Delete**. The built-in templates cannot be deleted.
 
 ## File structure
 
@@ -42,7 +42,7 @@ Fields marked "required" must be present, even if they have no effect. If one is
 
 | Field | Required | Description |
 |---|---|---|
-| `id` | yes | Unique identifier. Use only lowercase letters, digits and hyphens. `standard` and `modern` are reserved |
+| `id` | yes | Unique identifier. Use only lowercase letters, digits and hyphens. Do not use `standard` or `modern`: those are built-in names, and iPhone and iPad refuse them |
 | `name` | yes | Name shown in the app |
 | `description` | yes | Short description |
 | `author` | yes | Your name |
@@ -86,7 +86,7 @@ Keep the main subject centered: the edges are cropped on some screens.
 |---|---|---|---|
 | `corner_radius` | yes | 8 – 20 | Rounding of the panels |
 | `shadow_radius` | yes | 0 – 10 | Shadow of the panels |
-| `card_opacity` | no | 0.5 – 1.0 | Opacity of the panels; 1.0 is the default. Lower values let the background show through |
+| `card_opacity` | no | 0.5 – 1.0 | Opacity of the panels; 1.0 is the default. Lower values let the background show through. On iPhone and iPad, 1.0 is fully opaque; on Android the panels always stay partly see-through |
 
 ## Good to know
 
