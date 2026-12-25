@@ -3,6 +3,15 @@
 All notable changes per release. Newest first.
 Versions match the `vX.Y` tags and `CFBundleShortVersionString`.
 
+## 5.38 — 2026-12-25 (testversie)
+
+- **Laadkosten per uur (#99):** laadkosten rekenden met het daltarief, ook overdag en bij een dynamisch contract. Elk uur telt nu tegen zijn eigen prijs: normaal of dal bij een vast contract, de uurprijs met belasting, opslag en btw bij een dynamisch contract. De lijst op Laden, het sessiedetail, "Vandaag geladen" en de laadgeschiedenis gebruiken dezelfde berekening. Ontbreekt een uurprijs of je normaaltarief, dan zie je geen bedrag.
+- **Laden in de wintertijdnacht (#101):** een laadsessie die doorliep in de nacht dat de klok teruggaat, kon de app laten vastlopen.
+- **Beste moment (#100):** een klein beetje verwachte zon verdringt het goedkoopste uur niet meer. Hoe meer zon er verwacht wordt, hoe zwaarder die meetelt.
+- **Huisverbruik nu (#93):** bleef 's nachts op een oude waarde staan zolang de zonsensor op 0 stond. Het volgt nu de netmeter.
+- **Van demo of een andere Home Assistant naar je eigen (#95):** gegevens van de vorige verbinding blijven niet meer staan en je sensoren worden meteen herkend.
+- **Verbinding (#96, #97):** de melding "Ongeldig token" blijft staan en is vertaald. Een oude herstelpoging breekt een nieuwe verbinding niet meer af.
+
 ## 5.37 — 2026-12-10 (testversie)
 
 - **Laden op iPad (#88):** de titel bovenaan is weer zichtbaar. De actieradiuskaart is een stilstaand kaartbeeld; een verouderd beeld na annuleren wordt niet meer getoond.
