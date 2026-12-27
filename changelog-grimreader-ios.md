@@ -5,6 +5,12 @@ Versions match the `vX.Y` tags and `CFBundleShortVersionString`.
 
 > **Siri-schermvragen zijn experimenteel.** Op de geteste iPad bood Siri alleen een schermafbeelding aan. Het doorgeven van boekgegevens of EPUB-tekst aan ChatGPT is niet bevestigd.
 
+## 6.01 — 2026-12-27
+
+- **Rustiger kaarten in Modern.** De randen om kaarten en panelen zijn zachter, zodat de boeken meer opvallen dan de lijnen. Zoekvelden, spelerknoppen en de hoofdstukbalk houden hun duidelijke rand (#573).
+- **Eén vorm op alle schermen in Modern.** Lijsten en rasters hebben dezelfde achtergrond als Start, de zoekvelden zien er overal hetzelfde uit, en de knop voor lezen, luisteren of downloaden heeft overal dezelfde vorm (#574).
+- **Rustiger zijpaneel op de iPad.** In Modern is alleen de knop voor lezen of luisteren nog gevuld. Favoriet, Bewerk en Details staan als gelijke knoppen op één rij, bij grote tekst onder elkaar. Bekijk schrijver is een regel met een pijltje (#575).
+
 ## 6.00 — 2026-12-25
 
 - **Veiliger sjablonen importeren.** Een sjabloon met een ongeldige id kon bij het importeren andere mappen van de app wissen. Zo'n pakket wordt nu geweigerd met een duidelijke melding, voordat er iets verandert. Een id mag letters (a–z), cijfers, koppeltekens en lage streepjes bevatten. Al geïnstalleerde sjablonen blijven werken (#571).
