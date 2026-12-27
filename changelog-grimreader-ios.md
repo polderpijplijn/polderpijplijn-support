@@ -5,6 +5,13 @@ Versions match the `vX.Y` tags and `CFBundleShortVersionString`.
 
 > **Siri-schermvragen zijn experimenteel.** Op de geteste iPad bood Siri alleen een schermafbeelding aan. Het doorgeven van boekgegevens of EPUB-tekst aan ChatGPT is niet bevestigd.
 
+## 6.02 — 2026-12-27
+
+- **Rustiger boekpagina in Modern.** Alleen de knop voor lezen, luisteren of downloaden is nog gevuld. Favoriet, Bewerk en Meer staan er als gelijke knoppen onder, bij grote tekst onder elkaar. Het hartje in de bovenbalk is daarmee vervallen, en verwijderen staat alleen nog onder Meer (#576).
+- **Eerst waar het boek over gaat.** Op de iPhone staat Over dit boek nu direct onder het boek, gevolgd door de serie en de onderwerpen. De omslag is iets kleiner, zodat de knoppen eerder in beeld zijn (#576).
+- **Minder losse kaarten.** Uitgever, boekinformatie en planken staan samen op één kaart, en alle kaarten hebben dezelfde kop. Bekijk schrijver is een regel met een pijltje (#576).
+- **Ook voor boeken uit een catalogus.** Die hebben in Modern dezelfde volgorde, koppen en knoppen als je eigen boeken. De weergave Klassiek is niet veranderd (#576).
+
 ## 6.01 — 2026-12-27
 
 - **Rustiger kaarten in Modern.** De randen om kaarten en panelen zijn zachter, zodat de boeken meer opvallen dan de lijnen. Zoekvelden, spelerknoppen en de hoofdstukbalk houden hun duidelijke rand (#573).
