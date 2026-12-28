@@ -3,6 +3,24 @@
 All notable changes per release. Newest first.
 Versions match the `vX.Y` tags and `CFBundleShortVersionString`.
 
+## 5.41 — 2026-12-28 (testversie)
+
+- **Kop noemt de auto (#105):** laadt je auto van het net en vraagt hij het meeste stroom, dan staat er "Je auto laadt nu van het net." in plaats van "Je stroom komt nu van het net."
+- **Kleine bron, klein vak (#105):** levert de zon of het net maar weinig, dan is het vak in de energiestroom laag, met icoon en getal op één regel.
+- **Statusregel (#105):** toont alleen nog "Live" of "Live · op afstand". Het aantal entiteiten staat bij Instellingen.
+
+## 5.40 — 2026-12-27 (testversie)
+
+- **Huisverbruik 0,0 bij het openen (#104):** kwam de app op met een oude zonmeting, dan stond het huisverbruik op 0 terwijl er wel stroom werd gebruikt. De app zoekt nu op wat de netmeter aangaf op het moment van die zonmeting. Loopt de zonmeting achter terwijl je meer teruglevert dan zij aangeeft, dan zie je een schatting met "±". Is het verbruik echt niet bekend, dan staat er "–".
+
+## 5.39 — 2026-12-27 (testversie)
+
+- **Energiestroom op het Overzicht (#102):** je ziet in één beeld waar je stroom nu vandaan komt en waar hij heen gaat. Hoe breder de baan, hoe meer vermogen. Eronder staat één conclusie over vandaag, zoals "Vandaag kwam 76% van je stroom van eigen dak".
+- **Het Overzicht past bij je huis (#102):** heb je geen zonnepanelen, laadpaal of gas, dan zie je die ook niet. Zonder zonnepanelen gaat het over verbruik en kosten, zonder zonnepanelen en laadpaal zie je je verbruik per uur. De tab Laden verschijnt alleen met een laadpaal of een auto in Home Assistant.
+- **Zonmeting weg (#102):** geeft je zonsensor even niets door, dan staat er "Geen meting" in plaats van een misleidend getal.
+- **Huisverbruik zonder zonnepanelen (#94):** bleef leeg en toont nu je netafname, zonder de auto.
+- **Beste moment (#102):** de kaart zegt tot wanneer het gunstig is, of wanneer het gunstigste moment begint. Alleen gunstige uren zijn groen; rood en oranje zijn weg.
+
 ## 5.38 — 2026-12-25 (testversie)
 
 - **Laadkosten per uur (#99):** laadkosten rekenden met het daltarief, ook overdag en bij een dynamisch contract. Elk uur telt nu tegen zijn eigen prijs: normaal of dal bij een vast contract, de uurprijs met belasting, opslag en btw bij een dynamisch contract. De lijst op Laden, het sessiedetail, "Vandaag geladen" en de laadgeschiedenis gebruiken dezelfde berekening. Ontbreekt een uurprijs of je normaaltarief, dan zie je geen bedrag.
